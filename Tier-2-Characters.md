@@ -1,6 +1,6 @@
 ## Tier 2 Characters 
 
-Characters that frequently reappear
+Characters that reappear frequently
 
 ### Kade Newman
 
@@ -21,3 +21,7 @@ Characters that frequently reappear
 ### Steve Frontera
 
 ### Leviathan Dayston
+
+### Nicholas Dayston
+
+### Carla Almonte
