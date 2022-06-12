@@ -6,5 +6,5 @@
 
 ### [Tier 3 Characters](https://github.com/Yesman5/AoH/wiki/Tier-3-Characters)
 
-### Tier 4 Characters
+### [Tier 4 Characters](https://github.com/Yesman5/AoH/wiki/Tier-4-Characters)
 
