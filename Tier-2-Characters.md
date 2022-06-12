@@ -1,5 +1,3 @@
-## Tier 2 Characters 
-
 Characters that reappear frequently
 
 ### Kade Newman
