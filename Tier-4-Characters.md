@@ -1,0 +1,1 @@
+Characters that are usually only mentioned, sometimes appearing.
