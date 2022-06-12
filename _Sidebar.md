@@ -1,12 +1,14 @@
-**Characters**
+# Nagivation
 
-**Locations**
+## **Characters**
 
-**Events**
+## **Locations**
 
-**Parts**
+## **Events**
 
-**Powers and Abilitology**
+## **Parts**
 
-**More**
+## **Powers and Abilitology**
+
+## **More**
 
