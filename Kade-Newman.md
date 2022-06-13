@@ -1,3 +1,6 @@
+## Character Information
+ 
+
 |‎‎Q |‎A |
 | ------------- | ------------- |
 | Full Name     | Content Cell  |
@@ -40,6 +43,10 @@ Placeholder
 # Background
 ### Early Life
 Placeholder
+***
+# Relationships
+Placeholder
+***
 
 >Add any relevant sections and stuff after this
 
