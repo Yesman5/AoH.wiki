@@ -1,5 +1,5 @@
 The main focus of the story.
 
-### Locke Almonte
+### [Locke Almonte](https://github.com/Yesman5/AoH/wiki/Locke-Almonte)
 
 ### Daniel Hartman
