@@ -18,7 +18,7 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Steve Frontera](https://github.com/Yesman5/AoH/wiki/Steve-Frontera)
 
-### Leviathan Dayston
+### [Leviathan Dayston](https://github.com/Yesman5/AoH/wiki/Leviathan-Dayston)
 
 ### Nicholas Dayston
 
