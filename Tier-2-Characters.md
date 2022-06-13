@@ -12,7 +12,7 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Michael Lawson](https://github.com/Yesman5/AoH/wiki/Michael-Lawson)
 
-### Dohnnovan Harris
+### [Dohnnovan Harris](https://github.com/Yesman5/AoH/wiki/Dohnnovan-Harris)
 
 ### Jim Harris
 
