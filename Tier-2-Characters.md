@@ -8,7 +8,7 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Amelia Blithorne](https://github.com/Yesman5/AoH/wiki/Amelia-Blithorne)
 
-### Beau McCormick 
+### [Beau McCormick](https://github.com/Yesman5/AoH/wiki/Beau-McCormick) 
 
 ### Michael Lawson
 
