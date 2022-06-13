@@ -20,6 +20,6 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Leviathan Dayston](https://github.com/Yesman5/AoH/wiki/Leviathan-Dayston)
 
-### Nicholas Dayston
+### [Nicholas Dayston](https://github.com/Yesman5/AoH/wiki/Nicholas-Dayston)
 
 ### Carla Almonte
