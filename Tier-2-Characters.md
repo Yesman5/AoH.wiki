@@ -6,7 +6,7 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Melvin Edwards](https://github.com/Yesman5/AoH/wiki/Melvin-Edwards)
 
-### Amelia Blithorne
+### [Amelia Blithorne](https://github.com/Yesman5/AoH/wiki/Amelia-Blithorne)
 
 ### Beau McCormick 
 
