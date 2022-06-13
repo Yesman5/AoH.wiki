@@ -1,6 +1,6 @@
 Characters that reappear frequently and play a significant role in the story.
 
-### Kade Newman
+### [Kade Newman](https://github.com/Yesman5/AoH/wiki/Kade-Newman)
 
 ### Dexter Collins
 
