@@ -10,7 +10,7 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Beau McCormick](https://github.com/Yesman5/AoH/wiki/Beau-McCormick) 
 
-### Michael Lawson
+### [Michael Lawson](https://github.com/Yesman5/AoH/wiki/Michael-Lawson)
 
 ### Dohnnovan Harris
 
