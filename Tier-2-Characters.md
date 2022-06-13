@@ -14,7 +14,7 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Dohnnovan Harris](https://github.com/Yesman5/AoH/wiki/Dohnnovan-Harris)
 
-### Jim Harris
+### [Jim Harris](https://github.com/Yesman5/AoH/wiki/Jim-Harris)
 
 ### Steve Frontera
 
