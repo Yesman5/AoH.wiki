@@ -1,4 +1,4 @@
-Characters that reappear frequently
+Characters that reappear frequently and play a significant role in the story.
 
 ### Kade Newman
 
