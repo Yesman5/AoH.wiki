@@ -22,4 +22,4 @@ Characters that reappear frequently and play a significant role in the story.
 
 ### [Nicholas Dayston](https://github.com/Yesman5/AoH/wiki/Nicholas-Dayston)
 
-### Carla Almonte
+### [Carla Almonte](https://github.com/Yesman5/AoH/wiki/Carla-Almonte)
