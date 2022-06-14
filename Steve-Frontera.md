@@ -3,19 +3,19 @@
 
 |‎‎Q |‎A |
 | ------------- | ------------- |
-| Full Name     | Content Cell  |
-| Other Names   | Content Cell  |
-| Age           | Content Cell  |
-| Gender        | Content Cell  |
-| Powers and abilities        | Content Cell  |
-| Species       | Content Cell  |
-| Occupation    | Content Cell  |
-| Affiliations  | Content Cell  |
-| Goal          | Content Cell  |
-| Home          | Content Cell  |
-| Relatives     | Content Cell  |
-| Pets          | Content Cell  |
-| Allies        | Content Cell  |
+| Full Name     | Steven Tye Frontera  |
+| Other Names   | [incomplete]   |
+| Age           | 13  |
+| Gender        | Male  |
+| Powers and abilities        | Hyper-athleticism, [incomplete]   |
+| Species       | Human (lab created)|
+| Occupation    | Student, [incomplete]  |
+| Affiliations  | Harris brothers, [incomplete]  |
+| Goal          | Help provide for family, to avoid system-care (failed) [incomplete]  |
+| Home          | [incomplete]  |
+| Relatives     | Dohnnovan Harris (half brother), Jim Harris (adoptive brother), Nayeli Frontera (deceased mother), Harun Johnston (father) , Unnamed half-siblings, Unnamed extended family, Daniel Hartman (adoptive father) |
+| Pets          | None  |
+| Allies        | Dohnnovan Harris, Jim Harris, Locke Almonte, Kade Newman, Dexter Collins, Melvin Edwards, Amelia Blithorne, Daniel Hartman, Ezekiel Derricks (formerly), Unnamed classmates, Unnamed extended family (formerly), Flloyd McByrne, |
 | Enemies       | Content Cell  |
 | Likes         | Content Cell  |
 | Dislikes      | Content Cell  |
