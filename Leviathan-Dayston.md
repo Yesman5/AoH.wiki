@@ -3,17 +3,18 @@
 
 |‎‎Q |‎A |
 | ------------- | ------------- |
-| Full Name     | Content Cell  |
-| Other Names   | Content Cell  |
-| Age           | Content Cell  |
-| Gender        | Content Cell  |
-| Powers and abilities        | Content Cell  |
-| Species       | Content Cell  |
-| Occupation    | Content Cell  |
-| Affiliations  | Content Cell  |
-| Goal          | Content Cell  |
-| Home          | Content Cell  |
-| Relatives     | Content Cell  |
+| Full Name     | Leviathan Dayston|
+| Other Names   | Levi, Son of the Sea  |
+| Age           | 28  |
+| Gender        | Male |
+| Powers and abilities        | Water Manipulation, Aquatic Breathing  |
+| Species       | Human (Zittan)  |
+| Occupation    | Chief leader of Cellordian Rebel Forces (CRF), Sidekick (formerly)  |
+| Affiliations  | Nicolas Dayston, CRF, Mundism|
+| Goal          | To bring down the IHS, to end IHS reign in Cellordia, to resurrect Nicolas, to kill Daniel Hartman, to either convert or kill Locke|
+| Home          | Saint Malo, France (formerly), Karlsruhe, Germany (formerly)
+ New York, USA (formerly), Unknown, Capu (Cellordia) (currently)  |
+| Relatives     | Unknown father, Unknown mother, Colette Beaufort (adoptive mother figure), Nicolas Dayston (adoptive father), Locke (Almonte (sister by adoption)|
 | Pets          | Content Cell  |
 | Allies        | Content Cell  |
 | Enemies       | Content Cell  |
